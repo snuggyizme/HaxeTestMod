@@ -33,5 +33,6 @@ class ExampleMod extends Mod {
 		methifier.size = 2;
 		methifier.health = 140;
 		methifier.craftTime = 60;
+		
 	}
 }
