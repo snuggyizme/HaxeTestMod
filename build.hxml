@@ -1,0 +1,6 @@
+-cp src
+--main ExampleMod
+--jvm bin/HaxeExampleMod.jar
+--java-lib-extern lib/Mindustry.jar
+--resource mod.hjson
+--cmd jar uf bin/HaxeExampleMod.jar -C assets .
