@@ -1,8 +1,8 @@
-displayName: "Example Mod in Haxe"
-name: "haxeExampleMod"
+displayName: "Banana Meth Mod"
+name: "banana-meth-mod"
 author: "snuggyizme"
 main: "haxe.root.ExampleMod"
-description: "A Mindustry Haxe mod template"
+description: "A Mindustry Haxe mod example"
 version: 1.0.0
 minGameVersion: 160.3
 java: true // Little does he know...
